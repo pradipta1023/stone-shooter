@@ -107,8 +107,8 @@ export const drawLauncher = (finger, ctx, canvas) => {
 
 export const drawBase = (ctx, width, height) => {
   ctx.beginPath();
-  ctx.moveTo(0, 800);
-  ctx.lineTo(1800, 800);
+  ctx.moveTo(0, height - 200);
+  ctx.lineTo(width, height - 200);
   ctx.stroke();
 };
 
