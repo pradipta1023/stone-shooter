@@ -51,7 +51,7 @@ const App = () => {
     });
 
     hands.setOptions({
-      maxHands: 2,
+      maxHands: 1,
       modelComplexity: 1,
       minDetectionConfidence: 0.7,
       minTrackingConfidence: 0.7,
@@ -86,7 +86,7 @@ const App = () => {
         drawLauncher(finger, ctx, canvas);
         detectCollison(bulletsRef, stones, canvas, stoneRef, setTimeLeft);
 
-        if (Date.now() - lastShootTime.current > 200) {
+        if (Date.now() - lastShootTime.current > 50) {
           const { x, y } = getFingerPosition(finger, canvas);
           createBullet(x, bulletsRef);
           lastShootTime.current = Date.now();

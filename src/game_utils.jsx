@@ -123,7 +123,7 @@ export const showTimer = (ctx, endTime) => {
 };
 
 export const createBullet = (x, bulletsRef) => {
-  const bullet = { x, y: 795, speed: 5 };
+  const bullet = { x: x + 5, y: 810, speed: 15 };
 
   bulletsRef.current.push(bullet);
 };

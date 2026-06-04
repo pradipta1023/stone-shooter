@@ -19,10 +19,8 @@
 - Sometimes by seeing others I feel that I'm doing nothing. So this is also one
   of the reason I do more than stopping myself in between.
 - Honestly I have never done a whole project by taking feedback from mentors.
--
 - I have a problem of overthinking. Whenever I get a topic I start overthinking
   with that topic and at last I end up doing the things which I wish I wouldn't
   have done.
-
 - I really want to get rid of this fear & habbits and start working freely so
   that i can learn good practices and also not to do overthinking.
